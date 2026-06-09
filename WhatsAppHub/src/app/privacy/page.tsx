@@ -60,17 +60,29 @@ export default function PrivacyPage() {
             <p className="mt-2">
               If you have questions about this policy, contact us at{" "}
               <a
-                href="mailto:support@yourdomain.com"
+                href="mailto:info@grootsoftwares.com"
                 className="font-medium text-emerald-600 hover:text-emerald-700 dark:text-emerald-400 dark:hover:text-emerald-300"
               >
-                support@yourdomain.com
+                info@grootsoftwares.com
               </a>
               .
             </p>
           </section>
         </div>
 
-        <p className="mt-10 text-sm text-gray-500 dark:text-gray-400">
+        <p className="mt-10 flex flex-wrap gap-x-4 gap-y-2 text-sm text-gray-500 dark:text-gray-400">
+          <Link
+            href={PAGE_ROUTES.DATA_DELETION}
+            className="font-medium text-emerald-600 hover:text-emerald-700 dark:text-emerald-400"
+          >
+            Data Deletion Instructions
+          </Link>
+          <Link
+            href={PAGE_ROUTES.TERMS}
+            className="font-medium text-emerald-600 hover:text-emerald-700 dark:text-emerald-400"
+          >
+            Terms of Service
+          </Link>
           <Link
             href={PAGE_ROUTES.LOGIN}
             className="font-medium text-emerald-600 hover:text-emerald-700 dark:text-emerald-400"
